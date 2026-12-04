@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     canonical: 'https://mdmahfuz.com/learning',
   },
   openGraph: {
-    title: 'Accounting, Tax & VAT CA Notes | MD Mahfuzur Rahman',
+    title: 'Accounting, Tax & VAT CA Notes',
     description:
       'CA study notes on Accounting, Cost Accounting, Income Tax Act 2023, and Bangladesh VAT by MD Mahfuzur Rahman, Accounting Professional.',
     url: 'https://mdmahfuz.com/learning',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Accounting, Tax & VAT CA Notes | MD Mahfuzur Rahman',
+    title: 'Accounting, Tax & VAT CA Notes',
     description:
       'CA study notes on Accounting, Cost Accounting, Income Tax Act 2023, and Bangladesh VAT by MD Mahfuzur Rahman, Accounting Professional.',
     images: ['https://mdmahfuz.com/images/og-image.jpg'],

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: 'https://mdmahfuz.com/tools/mushak-6.6',
   },
   openGraph: {
-    title: 'Mushak 6.6 Generator (VDS Form BD) | MD Mahfuzur Rahman',
+    title: 'Mushak 6.6 Generator (VDS Form BD)',
     description: 'Generate NBR standard Mushak 6.6 (Certificate of Tax Deduction at Source) in one click. Free online VDS certificate generator for Bangladesh.',
     url: 'https://mdmahfuz.com/tools/mushak-6.6',
     siteName: 'MD Mahfuzur Rahman',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mushak 6.6 Generator (VDS Form BD) | MD Mahfuzur Rahman',
+    title: 'Mushak 6.6 Generator (VDS Form BD)',
     description: 'Generate NBR standard Mushak 6.6 (Certificate of Tax Deduction at Source) in one click. Free online VDS certificate generator for Bangladesh.',
     images: ['https://mdmahfuz.com/images/og-image.jpg'],
   },

@@ -18,32 +18,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }`, { slug });
 
   const fallbackTitle = slug.split("-").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
-  let rawTitle = post?.seo?.metaTitle || post?.title || fallbackTitle;
-  const BRAND_SUFFIX = " | MD Mahfuzur Rahman";
-  const hasBrand = rawTitle.includes("MD Mahfuzur Rahman");
-
-  let title: Metadata["title"];
-  let ogTitle: string;
-
-  if (hasBrand) {
-    if (rawTitle.length > 65) {
-      rawTitle = rawTitle.slice(0, 62).trim() + "...";
-    }
-    title = { absolute: rawTitle };
-    ogTitle = rawTitle;
-  } else {
-    if (rawTitle.length + BRAND_SUFFIX.length <= 65) {
-      title = rawTitle;
-      ogTitle = rawTitle + BRAND_SUFFIX;
-    } else if (rawTitle.length <= 65) {
-      title = { absolute: rawTitle };
-      ogTitle = rawTitle;
-    } else {
-      const truncated = rawTitle.slice(0, 62).trim() + "...";
-      title = { absolute: truncated };
-      ogTitle = truncated;
-    }
-  }
+  const rawTitle = (post?.seo?.metaTitle || post?.title || fallbackTitle)
+    .replace(/\s*[|\-–—]\s*MD Mahfuzur Rahman\s*$/i, "")
+    .trim();
+  const title = rawTitle.length > 65 ? `${rawTitle.slice(0, 62).trim()}...` : rawTitle;
+  const ogTitle = title;
 
   const fallbackDesc = `Read article on ${post?.title || fallbackTitle} by MD Mahfuzur Rahman.`;
   const rawDesc = post?.seo?.metaDescription || post?.excerpt || fallbackDesc;

@@ -19,7 +19,7 @@ export default function CV() {
 
   return (
     <div className="flex flex-col lg:flex-row gap-8 pb-10 min-h-screen lg:min-h-0 overflow-x-hidden">
-      <h1 className="sr-only">MD Mahfuzur Rahman — Accounting Professional CV (CA)</h1>
+      <h1 className="sr-only">MD Mahfuzur Rahman — Accounting Professional CV</h1>
 
       {/* LEFT SIDEBAR */}
       <div className="w-full lg:w-[350px] shrink-0">
@@ -381,10 +381,15 @@ export default function CV() {
                 <h4 className="font-semibold text-[16px] text-[var(--color-text-primary)]">Biplab Hossain FCA (ICAB), ACA (ICAEW)</h4>
                 <p className="text-[13px] text-[var(--color-text-secondary)] mb-1">Managing Partner</p>
                 <p className="text-[13px] text-[var(--color-text-secondary)] mb-1">Islam Quazi Shafique & Co.</p>
-                <div className="flex items-center gap-2 text-[13px] text-[var(--color-text-primary)]">
-                  <Phone size={14} className="text-[var(--color-brand-primary)]" />
-                  <span>+8801717322693</span>
-                </div>
+                <a
+                  href="https://www.linkedin.com/in/biplab-hossain-27832117/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-[13px] text-[var(--color-brand-primary)] font-medium hover:underline transition-colors"
+                >
+                  <Link2 size={14} className="shrink-0" />
+                  <span>LinkedIn Profile</span>
+                </a>
               </div>
             </div>
             <div className="glass-panel p-6 flex gap-4 items-center">
@@ -395,10 +400,15 @@ export default function CV() {
                 <h4 className="font-semibold text-[16px] text-[var(--color-text-primary)]">Tanveer Hossain</h4>
                 <p className="text-[13px] text-[var(--color-text-secondary)] mb-1">Head of Customer Experience</p>
                 <p className="text-[13px] text-[var(--color-text-secondary)] mb-1">Cartup (US-Bangla)</p>
-                <div className="flex items-center gap-2 text-[13px] text-[var(--color-text-primary)]">
-                  <Phone size={14} className="text-[var(--color-brand-primary)]" />
-                  <span>+8801711506533</span>
-                </div>
+                <a
+                  href="https://www.linkedin.com/in/tanveer-hussain-8371b81b/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-[13px] text-[var(--color-brand-primary)] font-medium hover:underline transition-colors"
+                >
+                  <Link2 size={14} className="shrink-0" />
+                  <span>LinkedIn Profile</span>
+                </a>
               </div>
             </div>
           </div>

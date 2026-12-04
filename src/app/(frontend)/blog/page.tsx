@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: 'https://mdmahfuz.com/blog',
   },
   openGraph: {
-    title: 'Accounting, Audit & Tax Blog (BD) | MD Mahfuzur Rahman',
+    title: 'Accounting, Audit & Tax Blog (BD)',
     description:
       'Practical articles on accounting, statutory auditing, financial statement review, Bangladesh VAT, and Income Tax Act 2023 by MD Mahfuzur Rahman.',
     url: 'https://mdmahfuz.com/blog',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Accounting, Audit & Tax Blog (BD) | MD Mahfuzur Rahman',
+    title: 'Accounting, Audit & Tax Blog (BD)',
     description:
       'Practical articles on accounting, statutory auditing, financial statement review, Bangladesh VAT, and Income Tax Act 2023 by MD Mahfuzur Rahman.',
     images: ['https://mdmahfuz.com/images/og-image.jpg'],

@@ -16,10 +16,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://mdmahfuz.com'),
-  title: {
-    default: 'MD Mahfuzur Rahman | Accounting Professional in Bangladesh',
-    template: '%s | MD Mahfuzur Rahman',
-  },
+  title: 'MD Mahfuzur Rahman | Accounting Professional in Bangladesh',
   description: 'MD Mahfuzur Rahman is an Accounting Professional & CA Articled Student in Bangladesh specializing in Statutory Audit, VAT, Income Tax & AI automation.',
   openGraph: {
     title: 'MD Mahfuzur Rahman | Accounting Professional in Bangladesh',

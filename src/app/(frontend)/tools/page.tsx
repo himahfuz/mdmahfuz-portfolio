@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://mdmahfuz.com/tools",
   },
   openGraph: {
-    title: "Accounting, Audit, VAT & Tax Tools BD | MD Mahfuzur Rahman",
+    title: "Accounting, Audit, VAT & Tax Tools BD",
     description:
       "Free online accounting, audit, VAT & tax compliance tools for Bangladesh: VAT Tax Calculator, Mushak 6.6 VDS Generator & AI Audit Reviewer.",
     url: "https://mdmahfuz.com/tools",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Accounting, Audit, VAT & Tax Tools BD | MD Mahfuzur Rahman",
+    title: "Accounting, Audit, VAT & Tax Tools BD",
     description:
       "Free online accounting, audit, VAT & tax compliance tools for Bangladesh: VAT Tax Calculator, Mushak 6.6 VDS Generator & AI Audit Reviewer.",
     images: ["https://mdmahfuz.com/images/og-image.jpg"],
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
 const localTools = [
   {
     _id: "local-vat-tax-calculator",
-    title: "VAT Tax Calculator (Bangladesh)",
+    title: "Online VAT & Tax Calculator",
     icon: "Calculator",
-    description: "Quickly calculate Gross, VAT, Tax, and Net Payable amounts for any service or supply in Bangladesh.",
+    description: "Calculate Gross Base, VAT, Tax/TDS, and Net Payable across 4 commercial modes: Including & Excluding VAT and Tax.",
     link: "/tools/vat-tax-calculator",
   },
   {

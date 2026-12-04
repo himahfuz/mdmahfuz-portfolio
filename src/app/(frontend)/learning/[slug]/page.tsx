@@ -26,10 +26,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .map(word => word.charAt(0).toUpperCase() + word.slice(1))
     .join(' ');
 
-  const rawTitle = post?.seo?.metaTitle || (post?.title ? `${post.title} | CA Study Notes` : `${fallbackTitle} | CA Study Notes`);
-  const hasBrand = rawTitle.includes('MD Mahfuzur Rahman');
-  const title = hasBrand ? { absolute: rawTitle } : rawTitle;
-  const ogTitle = hasBrand ? rawTitle : `${rawTitle} | MD Mahfuzur Rahman`;
+  const rawTitle = (
+    post?.seo?.metaTitle ||
+    (post?.title ? `${post.title} | CA Study Notes` : `${fallbackTitle} | CA Study Notes`)
+  )
+    .replace(/\s*[|\-–—]\s*MD Mahfuzur Rahman\s*$/i, "")
+    .trim();
+  const title = rawTitle.length > 65 ? `${rawTitle.slice(0, 62).trim()}...` : rawTitle;
+  const ogTitle = title;
 
   const fallbackDesc = post?.title
     ? `Study notes on ${post.title} (${post.category || 'CA Exam'}). Read online on MD Mahfuzur Rahman's learning portal.`

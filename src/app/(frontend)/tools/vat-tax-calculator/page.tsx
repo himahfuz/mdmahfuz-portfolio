@@ -5,16 +5,28 @@ import Calculator from "./Calculator";
 import VatTaxContent from "./VatTaxContent";
 
 export const metadata: Metadata = {
-  title: "VAT & Tax Calculator Bangladesh",
+  title: "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
   description:
-    "Free Bangladesh VAT and Tax calculator. Compute Gross Base, Net Payable, VAT, and Tax/TDS deductions across 4 billing modes with guides and FAQ.",
+    "Free Online VAT & Tax Calculator with formulas. Calculate Excluding VAT & Tax, Including VAT & Tax, Exclusive VAT Inclusive Tax & Inclusive VAT Exclusive Tax.",
+  keywords: [
+    "Online VAT Tax Calculator",
+    "VAT Calculator",
+    "Tax Calculator",
+    "Excluding VAT Tax",
+    "Including VAT Tax",
+    "Exclusive VAT Inclusive Tax",
+    "Inclusive VAT Exclusive Tax",
+    "VAT Tax calculation Formula",
+    "excluding vat and tax",
+    "vat and tax calculator",
+  ],
   alternates: {
     canonical: "https://mdmahfuz.com/tools/vat-tax-calculator",
   },
   openGraph: {
-    title: "VAT & Tax Calculator Bangladesh",
+    title: "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
     description:
-      "Free Bangladesh VAT and Tax calculator. Compute Gross Base, Net Payable, VAT, and Tax/TDS deductions across 4 billing modes with guides and FAQ.",
+      "Free Online VAT & Tax Calculator with formulas. Calculate Excluding VAT & Tax, Including VAT & Tax, Exclusive VAT Inclusive Tax & Inclusive VAT Exclusive Tax.",
     url: "https://mdmahfuz.com/tools/vat-tax-calculator",
     type: "website",
     siteName: "MD Mahfuzur Rahman",
@@ -24,15 +36,15 @@ export const metadata: Metadata = {
         url: "https://mdmahfuz.com/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "VAT & Tax Calculator Bangladesh - MD Mahfuzur Rahman",
+        alt: "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "VAT & Tax Calculator Bangladesh",
+    title: "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
     description:
-      "Free Bangladesh VAT and Tax calculator. Compute Gross Base, Net Payable, VAT, and Tax/TDS deductions across 4 billing modes with guides and FAQ.",
+      "Free Online VAT & Tax Calculator with formulas. Calculate Excluding VAT & Tax, Including VAT & Tax, Exclusive VAT Inclusive Tax & Inclusive VAT Exclusive Tax.",
     images: ["https://mdmahfuz.com/images/og-image.jpg"],
   },
 };
@@ -44,9 +56,9 @@ const jsonLdGraph = {
       "@type": "WebPage",
       "@id": "https://mdmahfuz.com/tools/vat-tax-calculator#webpage",
       "url": "https://mdmahfuz.com/tools/vat-tax-calculator",
-      "name": "VAT & Tax Calculator Bangladesh",
+      "name": "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
       "description":
-        "Free Bangladesh VAT and Tax calculator. Compute Gross Base, Net Payable, VAT, and Tax/TDS deductions across 4 billing modes with guides and FAQ.",
+        "Free Online VAT & Tax Calculator with formulas. Calculate Excluding VAT & Tax, Including VAT & Tax, Exclusive VAT Inclusive Tax & Inclusive VAT Exclusive Tax.",
       "inLanguage": "en-US",
       "breadcrumb": {
         "@id": "https://mdmahfuz.com/tools/vat-tax-calculator#breadcrumb",
@@ -58,10 +70,10 @@ const jsonLdGraph = {
     {
       "@type": "WebApplication",
       "@id": "https://mdmahfuz.com/tools/vat-tax-calculator#webapp",
-      "name": "VAT & Tax Calculator Bangladesh",
+      "name": "Online VAT & Tax Calculator",
       "url": "https://mdmahfuz.com/tools/vat-tax-calculator",
       "description":
-        "Free Bangladesh VAT and Tax calculator. Compute Gross Base, Net Payable, VAT, and Tax/TDS deductions across 4 billing modes with guides and FAQ.",
+        "Free Online VAT & Tax Calculator with formulas. Calculate Excluding VAT & Tax, Including VAT & Tax, Exclusive VAT Inclusive Tax & Inclusive VAT Exclusive Tax.",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript",
@@ -69,7 +81,7 @@ const jsonLdGraph = {
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "BDT",
+        "priceCurrency": "USD",
       },
       "author": {
         "@id": "https://mdmahfuz.com/#person",

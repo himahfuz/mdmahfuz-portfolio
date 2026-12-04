@@ -1,10 +1,10 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Accounting Professional CV (CA)',
+  title: 'Accounting Professional CV | MD Mahfuzur Rahman',
   description: 'CV of MD Mahfuzur Rahman, Accounting Professional & CA Articled Student at Islam Quazi Shafique & Co., skilled in Audit, IFRS, VAT, Tax & Power BI.',
   openGraph: {
-    title: 'Accounting Professional CV (CA) | MD Mahfuzur Rahman',
+    title: 'Accounting Professional CV | MD Mahfuzur Rahman',
     description: 'CV of MD Mahfuzur Rahman, Accounting Professional & CA Articled Student at Islam Quazi Shafique & Co., skilled in Audit, IFRS, VAT, Tax & Power BI.',
     url: 'https://mdmahfuz.com/cv',
     siteName: 'MD Mahfuzur Rahman',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Accounting Professional CV (CA) | MD Mahfuzur Rahman',
+    title: 'Accounting Professional CV | MD Mahfuzur Rahman',
     description: 'CV of MD Mahfuzur Rahman, Accounting Professional & CA Articled Student at Islam Quazi Shafique & Co., skilled in Audit, IFRS, VAT, Tax & Power BI.',
     images: ['https://mdmahfuz.com/images/og-image.jpg'],
   },
@@ -34,7 +34,7 @@ const cvJsonLd = {
   "@type": "ProfilePage",
   "@id": "https://mdmahfuz.com/cv#profilepage",
   "url": "https://mdmahfuz.com/cv",
-  "name": "Accounting Professional CV (CA) | MD Mahfuzur Rahman",
+  "name": "Accounting Professional CV | MD Mahfuzur Rahman",
   "description":
     "CV of MD Mahfuzur Rahman, Accounting Professional & CA Articled Student at Islam Quazi Shafique & Co., skilled in Audit, IFRS, VAT, Tax & Power BI.",
   "mainEntity": {

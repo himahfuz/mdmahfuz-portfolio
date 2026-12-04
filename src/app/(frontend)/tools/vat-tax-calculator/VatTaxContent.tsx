@@ -50,7 +50,7 @@ export default function VatTaxContent() {
                 Enter Amount & Rates
               </h3>
               <p className="text-[14px] text-[var(--color-text-secondary)] leading-relaxed">
-                Input your transaction amount (BDT), followed by the specific Tax/TDS rate (%) and VAT rate (%) applicable to your service or supply.
+                Input your transaction amount, followed by the specific Tax/TDS rate (%) and VAT rate (%) applicable to your service or supply.
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-black/5 dark:border-white/5 text-[12.5px] text-[var(--color-brand-primary)] font-medium">
@@ -71,13 +71,13 @@ export default function VatTaxContent() {
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-black/5 dark:border-white/5 text-[12.5px] text-[var(--color-brand-primary)] font-medium">
-              Reconciled Without ±1 BDT Discrepancy
+              Reconciled Without ±1 Rounding Discrepancy
             </div>
           </div>
         </div>
       </section>
 
-      {/* 2. How to Calculate VAT in Bangladesh (4 Modes with Formulas & Calculation Examples) */}
+      {/* 2. VAT & Tax Calculation Formulas (4 Commercial Modes) */}
       <section aria-labelledby="how-to-calc-vat-heading" className="space-y-6">
         <div className="flex items-center gap-3 pb-2 border-b border-black/10 dark:border-white/10">
           <div className="w-10 h-10 rounded-xl bg-[var(--color-brand-primary)]/10 text-[var(--color-brand-primary)] flex items-center justify-center font-bold">
@@ -88,7 +88,7 @@ export default function VatTaxContent() {
               id="how-to-calc-vat-heading"
               className="font-poppins font-bold text-[22px] md:text-[26px] text-[var(--color-text-primary)]"
             >
-              How to Calculate VAT in Bangladesh
+              VAT &amp; Tax Calculation Formulas (4 Commercial Modes)
             </h2>
             <p className="text-[14px] text-[var(--color-text-secondary)]">
               Mathematical formulas and practical calculation examples for the 4 commercial calculation modes.
@@ -259,7 +259,7 @@ export default function VatTaxContent() {
         </div>
       </section>
 
-      {/* 3. Understanding VAT, TDS and VDS */}
+      {/* 3. Understanding VAT, Withholding Tax (TDS), and Gross Base */}
       <section aria-labelledby="understanding-heading" className="space-y-6">
         <div className="flex items-center gap-3 pb-2 border-b border-black/10 dark:border-white/10">
           <div className="w-10 h-10 rounded-xl bg-[var(--color-brand-primary)]/10 text-[var(--color-brand-primary)] flex items-center justify-center font-bold">
@@ -270,10 +270,10 @@ export default function VatTaxContent() {
               id="understanding-heading"
               className="font-poppins font-bold text-[22px] md:text-[26px] text-[var(--color-text-primary)]"
             >
-              Understanding VAT, TDS and VDS in Bangladesh
+              Understanding VAT, Withholding Tax (TDS), and Gross Base
             </h2>
             <p className="text-[14px] text-[var(--color-text-secondary)]">
-              Key differences, statutory roles, and the mathematical framework used by this calculator.
+              Key differences, commercial billing roles, and the mathematical framework used by this calculator.
             </p>
           </div>
         </div>
@@ -285,27 +285,27 @@ export default function VatTaxContent() {
               VAT (Value Added Tax)
             </div>
             <p className="text-[13.5px] text-[var(--color-text-secondary)] leading-relaxed">
-              Governed by the <em>Value Added Tax and Supplementary Duty Act, 2012</em>. VAT is an indirect tax on domestic consumption collected by suppliers on taxable goods or services and remitted to the NBR.
+              An indirect consumption tax applied to the supply of goods and services. Suppliers add VAT on top of the agreed gross base price and remit the collected amount to their local tax authority.
             </p>
           </div>
 
           <div className="glass-panel p-6 space-y-2">
             <div className="flex items-center gap-2 font-semibold text-[16px] text-[var(--color-text-primary)]">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
-              TDS (Tax Deducted at Source)
+              Withholding Tax / TDS
             </div>
             <p className="text-[13.5px] text-[var(--color-text-secondary)] leading-relaxed">
-              Governed by the <em>Income Tax Act, 2023</em>. TDS is direct income tax withheld by the paying entity from the vendor’s gross contract payment and deposited under the vendor’s TIN.
+              Direct income tax withheld at source by the paying entity from the vendor’s gross contract payment and deposited under the vendor’s tax identification number according to local tax rules.
             </p>
           </div>
 
           <div className="glass-panel p-6 space-y-2">
             <div className="flex items-center gap-2 font-semibold text-[16px] text-[var(--color-text-primary)]">
               <span className="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
-              VDS (VAT Deducted at Source)
+              Gross Base vs. Net Payable
             </div>
             <p className="text-[13.5px] text-[var(--color-text-secondary)] leading-relaxed">
-              A statutory withholding mechanism where prescribed withholding entities (e.g. government bodies, banks, listed firms) deduct the VAT from the bill and issue a Mushak-6.6 certificate.
+              The Gross Base is the pre-VAT contract value used to compute both VAT and withholding tax. Net Payable is the cash amount received after deducting withholding tax from the Gross Base.
             </p>
           </div>
         </div>
@@ -315,7 +315,7 @@ export default function VatTaxContent() {
             Mathematical Model Clarification
           </h3>
           <p className="text-[14px] text-[var(--color-text-secondary)] leading-relaxed">
-            This calculator implements a clean mathematical model where <strong>Tax/TDS is calculated on the Gross Base amount</strong> and <strong>VAT is added onto the Gross Base amount</strong>. In real-world commercial transactions, statutory withholding responsibilities, advance taxes, and payment flows depend on specific procurement rules, supplier registration status, and current NBR SROs.
+            This calculator implements a clean mathematical model where <strong>Tax/TDS is calculated on the Gross Base amount</strong> and <strong>VAT is added onto the Gross Base amount</strong>. In real-world commercial transactions, statutory withholding responsibilities, advance taxes, and payment flows depend on local procurement rules, supplier registration status, and applicable tax regulations.
           </p>
         </div>
       </section>
@@ -334,7 +334,7 @@ export default function VatTaxContent() {
               Frequently Asked Questions (FAQ)
             </h2>
             <p className="text-[14px] text-[var(--color-text-secondary)]">
-              Authoritative answers to common questions regarding VAT and Tax calculation in Bangladesh.
+              Answers to common questions regarding VAT &amp; Tax calculation formulas, billing modes, and regional statutory rules.
             </p>
           </div>
         </div>

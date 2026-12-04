@@ -17,25 +17,25 @@ const MODES: ModeOption[] = [
     id: "net",
     label: "Excluding VAT & Tax (Net)",
     badge: "Net-to-Gross Mode",
-    inputLabel: "Net Amount you want to receive (BDT)",
+    inputLabel: "Net Amount You Want to Receive",
   },
   {
     id: "total",
     label: "Including VAT & Tax (Total)",
     badge: "Gross-to-Net Mode",
-    inputLabel: "Total Budget / Inclusive Amount (BDT)",
+    inputLabel: "Total Budget / Inclusive Amount",
   },
   {
     id: "excl_vat_incl_tax",
     label: "Exclusive VAT, Inclusive Tax",
     badge: "Base Contract Mode",
-    inputLabel: "Base Bill / Contract Amount (Excl. VAT) (BDT)",
+    inputLabel: "Base Bill / Contract Amount (Excl. VAT)",
   },
   {
     id: "incl_vat_excl_tax",
     label: "Inclusive VAT, Exclusive Tax",
     badge: "Reverse VAT & Tax Mode",
-    inputLabel: "Net Amount with VAT (Excl. Tax) (BDT)",
+    inputLabel: "Net Amount with VAT (Excl. Tax)",
   },
 ];
 
@@ -99,7 +99,7 @@ export default function Calculator() {
     const roundedTax = Math.round(taxAmount);
     const roundedVat = Math.round(vatAmount);
 
-    // Compute totalPayable and netPayable using rounded values to eliminate ±1 BDT disparity
+    // Compute totalPayable and netPayable using rounded values to eliminate ±1 rounding disparity
     const finalTotalPayable = roundedGross + roundedVat;
     const finalNetPayable = roundedGross - roundedTax;
 
@@ -128,11 +128,11 @@ export default function Calculator() {
             <LucideIcons.Calculator size={24} />
           </div>
           <h1 className="font-poppins font-bold text-[30px] md:text-[36px] text-[var(--color-text-primary)] leading-tight">
-            VAT Tax Calculator (Bangladesh)
+            Online VAT &amp; Tax Calculator
           </h1>
         </div>
-        <p className="font-inter text-[15px] text-[var(--color-text-secondary)] mt-4 leading-relaxed max-w-3xl">
-          Input your transaction amount and applicable VAT and Tax/TDS rates to calculate Gross Base, user-entered tax deductions, VAT amounts, client billing totals, and net payable.
+        <p className="font-inter text-[15px] text-[var(--color-text-secondary)] mt-4 leading-relaxed">
+          Use this free Online VAT &amp; Tax Calculator to compute Gross Base, tax deductions, VAT additions, total invoice, and net payable across 4 modes: Excluding VAT &amp; Tax, Including VAT &amp; Tax, Exclusive VAT &amp; Inclusive Tax, and Inclusive VAT &amp; Exclusive Tax—complete with step-by-step VAT &amp; Tax calculation formulas.
         </p>
       </div>
 
@@ -511,7 +511,7 @@ export default function Calculator() {
             <div className="mt-6 flex items-start gap-2 text-[12px] text-[var(--color-text-secondary)] opacity-85">
               <LucideIcons.Info size={14} className="mt-0.5 shrink-0" />
               <p>
-                Disclaimer: This tool calculates mathematical breakdowns based on user-supplied rates and amounts. It does not determine statutory rates under the VAT & SD Act 2012 or Income Tax Act 2023. Always verify applicable rates with official NBR SROs or a certified tax consultant.
+                Disclaimer: This tool calculates mathematical breakdowns based on user-entered VAT and Tax/TDS rates and amounts. It does not determine statutory rates for any jurisdiction. Always verify applicable tax rates with your local tax authority or a certified tax consultant.
               </p>
             </div>
           </div>
@@ -548,7 +548,7 @@ export default function Calculator() {
                     ) : (
                       <>
                         <p>
-                          You requested a net amount of <strong>{amtNum.toLocaleString("en-IN")}</strong>. Under Bangladesh tax regulations, TDS (Tax Deducted at Source) must be deducted from the <em>Gross</em> base amount, not the Net amount. Therefore, your requested Net amount represents <strong>{taxComplement}%</strong> (100% - {taxRNum}%) of the total Gross base.
+                          You requested a net amount of <strong>{amtNum.toLocaleString("en-IN")}</strong>. Under standard withholding tax rules, Tax/TDS (Tax Deducted at Source) is deducted from the <em>Gross</em> base amount, not the Net amount. Therefore, your requested Net amount represents <strong>{taxComplement}%</strong> (100% - {taxRNum}%) of the total Gross base.
                         </p>
                         <ol className="list-decimal pl-5 space-y-2 mt-3">
                           <li>
