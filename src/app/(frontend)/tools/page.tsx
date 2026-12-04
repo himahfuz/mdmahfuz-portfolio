@@ -20,21 +20,12 @@ export const metadata: Metadata = {
     siteName: "MD Mahfuzur Rahman",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "https://mdmahfuz.com/images/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Accounting, Audit, VAT & Tax Tools BD - MD Mahfuzur Rahman",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Accounting, Audit, VAT & Tax Tools BD",
     description:
       "Free online accounting, audit, VAT & tax compliance tools for Bangladesh: VAT Tax Calculator, Mushak 6.6 VDS Generator & AI Audit Reviewer.",
-    images: ["https://mdmahfuz.com/images/og-image.jpg"],
   },
 };
 

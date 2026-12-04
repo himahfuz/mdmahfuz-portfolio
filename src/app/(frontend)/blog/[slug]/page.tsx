@@ -29,7 +29,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const description = rawDesc.length > 155 ? `${rawDesc.slice(0, 152).trim()}...` : rawDesc;
 
   const canonicalUrl = `https://mdmahfuz.com/blog/${slug}`;
-  const ogImageUrl = post?.thumbnail || 'https://mdmahfuz.com/images/og-image.jpg';
 
   return {
     title,
@@ -41,20 +40,24 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: canonicalUrl,
       siteName: 'MD Mahfuzur Rahman',
       type: "article",
-      images: [
-        {
-          url: ogImageUrl,
-          width: 1200,
-          height: 630,
-          alt: typeof title === "string" ? title : ogTitle,
-        },
-      ],
+      ...(post?.thumbnail
+        ? {
+            images: [
+              {
+                url: post.thumbnail,
+                width: 1200,
+                height: 630,
+                alt: ogTitle,
+              },
+            ],
+          }
+        : {}),
     },
     twitter: {
       card: 'summary_large_image',
       title: ogTitle,
       description,
-      images: [ogImageUrl],
+      ...(post?.thumbnail ? { images: [post.thumbnail] } : {}),
     },
   };
 }

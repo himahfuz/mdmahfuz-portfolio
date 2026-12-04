@@ -31,10 +31,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://mdmahfuz.com/images/og-image.jpg',
+        url: '/og/mushak-6.6.webp',
         width: 1200,
         height: 630,
-        alt: 'Mushak 6.6 Form & Format – Online VDS Certificate Generator',
+        alt: 'Mushak 6.6 Form & Format Generator',
       },
     ],
   },
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title: 'Mushak 6.6 Form & Format – Online VDS Certificate Generator',
     description:
       'Generate & print NBR standard Mushak 6.6 form and format (VDS Certificate / Mushok 6.6) online in A4 landscape with auto VAT calculation and PDF export.',
-    images: ['https://mdmahfuz.com/images/og-image.jpg'],
+    images: ['/og/mushak-6.6.webp'],
   },
 };
 

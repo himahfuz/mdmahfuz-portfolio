@@ -33,10 +33,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://mdmahfuz.com/images/og-image.jpg",
+        url: "/og/vat-tax-calculator.webp",
         width: 1200,
         height: 630,
-        alt: "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
+        alt: "Online VAT & Tax Calculator",
       },
     ],
   },
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Online VAT & Tax Calculator – Including & Excluding VAT/Tax",
     description:
       "Free Online VAT & Tax Calculator with formulas. Calculate Excluding VAT & Tax, Including VAT & Tax, Exclusive VAT Inclusive Tax & Inclusive VAT Exclusive Tax.",
-    images: ["https://mdmahfuz.com/images/og-image.jpg"],
+    images: ["/og/vat-tax-calculator.webp"],
   },
 };
 

@@ -16,21 +16,12 @@ export const metadata: Metadata = {
     siteName: "MD Mahfuzur Rahman",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "https://mdmahfuz.com/images/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "MD Mahfuzur Rahman - Privacy Policy",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Privacy Policy",
     description:
       "Privacy Policy for mdmahfuz.com. Learn how data is handled when using our Bangladesh VAT & Tax calculator, Mushak 6.6 generator, and portfolio.",
-    images: ["https://mdmahfuz.com/images/og-image.jpg"],
   },
 };
 

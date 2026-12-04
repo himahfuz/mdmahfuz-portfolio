@@ -18,21 +18,12 @@ export const metadata: Metadata = {
     siteName: "MD Mahfuzur Rahman",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "https://mdmahfuz.com/images/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "AI Financial Statement Audit Reviewer - MD Mahfuzur Rahman",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "AI Financial Statement Audit Reviewer",
     description:
       "AI-assisted Financial Statement Audit Reviewer for PDF and Excel. Detect footing errors, cross-statement mismatches, schedule gaps & disclosures.",
-    images: ["https://mdmahfuz.com/images/og-image.jpg"],
   },
 };
 
