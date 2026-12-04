@@ -148,11 +148,11 @@ export default function Mushak66Client() {
         {/* Header Section */}
         <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
           <h1 className="text-3xl font-bold text-gray-900 tracking-tight flex items-center gap-2">
-            <FileText className="h-8 w-8 text-blue-600" />
-            Mushak 6.6 Online Form - VDS Certificate
+            <FileText className="h-8 w-8 text-blue-600 shrink-0" />
+            Mushak 6.6 Form &amp; Format (VDS Certificate Generator)
           </h1>
           <p className="text-gray-500 mt-2 text-base">
-            Generate NBR standard Mushak 6.6 (Certificate of Tax Deduction at Source) in one click. Auto formats for A4 landscape printing.
+            Generate and print the official NBR standard Mushak 6.6 form and format (VDS Certificate / Mushok 6.6) in one click. Auto-calculates deducted VAT and formats cleanly for A4 landscape PDF export.
           </p>
         </div>
 

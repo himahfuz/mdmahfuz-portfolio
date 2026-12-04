@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Home, ChevronRight } from "lucide-react";
+import { Home, ChevronRight, Puzzle, ExternalLink } from "lucide-react";
 import Calculator from "./Calculator";
 import VatTaxContent from "./VatTaxContent";
 
@@ -251,6 +251,36 @@ export default function Page() {
         </nav>
 
         <Calculator />
+
+        {/* Chrome Extension Promotional Banner */}
+        <aside aria-label="Chrome Extension" className="max-w-6xl mx-auto font-inter">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 sm:p-6 rounded-2xl bg-white border border-gray-200/80 shadow-sm my-8">
+            <div className="flex items-start gap-4">
+              <div className="w-11 h-11 rounded-xl bg-[var(--color-brand-primary)]/10 text-[var(--color-brand-primary)] flex items-center justify-center shrink-0">
+                <Puzzle size={22} />
+              </div>
+              <div className="space-y-1">
+                <p className="font-poppins font-bold text-[17px] text-[var(--color-text-primary)] leading-snug">
+                  Calculate Faster with Our Chrome Extension
+                </p>
+                <p className="text-[14px] text-[var(--color-text-secondary)] leading-relaxed">
+                  Want quick access anytime? Add the free VAT &amp; Tax Calculator extension to your browser to compute Excluding &amp; Including VAT/Tax directly from your toolbar without opening a new tab.
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="https://chromewebstore.google.com/detail/vat-tax-calculator/fpacocnogmmnhaabmllnnnaambpfdenf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-medium text-[14px] text-white bg-[#1b7a56] hover:bg-[#156345] transition"
+            >
+              <span>Add to Chrome</span>
+              <ExternalLink size={15} />
+            </a>
+          </div>
+        </aside>
+
         <VatTaxContent />
       </div>
     </>
